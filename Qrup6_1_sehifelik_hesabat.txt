@@ -1,0 +1,44 @@
+
+SÜNİ İNTELLEKT VƏ ETİKA: KREDİT TƏSDİQİNDƏ QƏRƏZ
+QRUP 6 – HESABAT
+
+Layihənin məqsədi kredit təsdiqi qərarlarında qruplar arasında fərqlərin olub-olmadığını araşdırmaq və sadə modellərin bu fərqləri təkrarlayıb-təkrarlamadığını müəyyən etməkdir. Təhlildə sintetik, yəni real insanlara aid olmayan məlumatlardan istifadə edilmişdir.
+
+MƏLUMATLARIN TƏMİZLƏNMƏSİ
+İlkin məlumatlarda 241 sətir və 6 sütun var idi. Təkrar sətirlər silinmiş, cins yazılışları vahid formaya salınmış, mənfi gəlirlər boş dəyər kimi qəbul edilmiş və gəliri boş olan müraciətlər təhlildən çıxarılmışdır. Nəticədə 237 sətir saxlanılmışdır. Bu qərarlar təhlilin daha ardıcıl aparılması üçün verilmişdir.
+
+TƏHLİLİN NƏTİCƏLƏRİ
+Təmizlənmiş məlumatlarda ümumi kredit təsdiq faizi 47.68% olmuşdur.
+
+Cins üzrə təsdiq faizləri: Kişi: 65.57%; Qadın: 28.7%.
+
+Yaş qrupları üzrə təsdiq faizləri: 18-30: 54.35%; 31-45: 44.44%; 46+: 41.82%.
+
+Gəlir sinfi və cins üzrə təsdiq faizləri: Aşağı gəlir sinfi, Kişi: 28.0%; Aşağı gəlir sinfi, Qadın: 5.0%; Orta gəlir sinfi, Kişi: 62.5%; Orta gəlir sinfi, Qadın: 14.0%; Yüksək gəlir sinfi, Kişi: 87.76%; Yüksək gəlir sinfi, Qadın: 55.56%.
+
+Bu nəticələr qruplar arasında fərqlərin olub-olmadığını göstərir. Lakin fərqlərin özü avtomatik olaraq ayrı-seçkiliyin sübutu hesab edilə bilməz.
+
+MODELİN QİYMƏTLƏNDİRİLMƏSİ
+Sadə qayda modelinin doğruluğu 73.00%, hamıya rədd cavabı verən baza modelinin doğruluğu isə 52.32% olmuşdur. Logistic Regression modelinin doğruluğu 81.67% təşkil etmişdir.
+
+Logistic Regression modelinin cins üzrə doğruluğu: Kişi: 59.26%; Qadın: 42.42%.
+
+Modelə cins sütunu daxil edilməsə də, gəlir və kredit tarixçəsi kimi digər göstəricilər qruplar arasında fərqli nəticələr yarada bilər. Buna görə cins sütununun çıxarılması qərəzin tam aradan qalxmasına zəmanət vermir. Yüksək doğruluq da modelin ədalətli olduğunu sübut etmir.
+
+ETİK MƏSƏLƏLƏR VƏ TƏKLİFLƏR
+Qərəzin mümkün mənbələrindən biri təlim məlumatlarında əvvəlki qərarların qeyri-bərabər əks olunmasıdır. Qərəzi azaltmaq üçün üç üsul təklif olunur:
+1. Verilənlərin müxtəlif qrupları düzgün təmsil etməsini təmin etmək.
+2. Modelin nəticələrini cins və yaş qrupları üzrə mütəmadi müqayisə etmək.
+3. Kredit qərarlarında insan nəzarətini və qərarlara yenidən baxılması imkanını saxlamaq.
+
+Müştərilərin şəxsi məlumatları qorunmalı, yalnız zəruri məlumatlardan istifadə edilməli və modelin qərar vermə prinsipləri şəffaf olmalıdır.
+
+MƏHDUDİYYƏTLƏR
+Bu məlumatlar sintetikdir və real kredit müraciətlərini təmsil etməyə bilər. Buna görə nəticələri real bank qərarlarına birbaşa tətbiq etmək olmaz. Real istifadə üçün daha geniş və müxtəlif məlumatlar, əlavə sosial-iqtisadi göstəricilər, müstəqil ədalətlilik yoxlamaları və insan nəzarəti tələb olunur.
+
+MƏNBƏLƏR
+1. “Python ilə Məlumatların Təhlili” – layihə təlimatında göstərilən 6–13, 16–17, 19, 21, 25-ci fəsillər.
+2. Scikit-learn – Logistic Regression sənədləri: https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+
+SÜNİ İNTELLEKT ALƏTİNDƏN İSTİFADƏ
+Bu layihənin kodunun hazırlanması və hesabat mətninin formalaşdırılması zamanı süni intellekt alətindən kömək alınmışdır. Nəticələr layihənin CSV məlumatları əsasında hesablanmışdır.
